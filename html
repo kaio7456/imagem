@@ -1,0 +1,173 @@
+ 
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapa dos Escritórios</title>
+ 
+  <style>
+    :root {
+      --bg: #852020;
+      --primary: #ff0000;
+      --text: #ffffff;
+      --border: #000000;
+      --muted: #000000;
+      --white: #c78282;
+    }
+ 
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      scroll-behavior: smooth;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+ 
+    header {
+      background: #5f71a3;
+      color: #ffffff;
+      padding: 1rem 2rem;
+    }
+    header h1 { margin: 0; font-size: 1.5rem; }
+ 
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+ 
+    .figure {
+      position: relative;
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,.08);
+      background: var(--white);
+    }
+ 
+    .figure img {
+      display: block;
+      width: 800px; /* Mantém a largura real para o mapa */
+      max-width: 100%;
+      height: auto;
+    }
+ 
+    .figcaption {
+      padding: .6rem 1rem;
+      font-size: .95rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: var(--white);
+    }
+ 
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-top: 1rem;
+    }
+ 
+    nav a {
+      padding: .4rem .6rem;
+      border-radius: 6px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    nav a:hover { background: #f9fafb; }
+ 
+    section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+    }
+    section h2 {
+      color: var(--primary);
+      margin-top: 0;
+    }
+ 
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mapa dos Escritórios</h1>
+  </header>
+ 
+  <main>
+    <figure class="figure">
+      <!-- Imagem do layout -->
+      <img
+        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80%22
+        alt="Layout dos escritórios com múltiplos ambientes representados"
+       >
+        <area shape="rect"
+              coords="50,30,250,150"
+              href="#recepcao"
+              alt="Recepção"
+                   href="#desenvolvimento"
+              alt="Desenvolvimento"
+             marketing
+              alt="Marketing"
+             
+              href="#rh"
+              alt="Recursos Humanos"
+             diretoria
+             e os atalhos abaixo para acesso rápido.
+      figcaption>
+    </figure>
+ 
+    <!-- Atalhos de navegação -->
+    <nav aria-label="Atalhos de departamentos">
+      #recepcaoRecepção</a>
+      #desenvolvimentoDesenvolvimento</a>
+      #marketingMarketing</a>
+      #rhRH</a>
+      #diretoriaDiretoria</a>
+    </nav>
+ 
+    <!-- Seções com as informações de cada departamento -->
+    <section id="recepcao">
+      <h2>Recepção</h2>
+      <p>Responsável por acolher visitantes, atender ligações e direcionar demandas. Horário de atendimento: 8h–18h.</p>
+    </section>
+ 
+    <section id="desenvolvimento">
+      <h2>Desenvolvimento</h2>
+      <p>Equipe técnica dedicada à engenharia de software, qualidade e entrega contínua.</p>
+    </section>
+ 
+    <section id="marketing">
+      <h2>Marketing</h2>
+      <p>Cuida da estratégia de marca, campanhas digitais, conteúdo e otimização de aquisição/retenção com base em dados.</p>
+    </section>
+ 
+    <section id="rh">
+      <h2>Recursos Humanos (RH)</h2>
+      <p>Responsável por recrutamento, benefícios, folha de pagamento, treinamento e cultura organizacional.</p>
+    </section>
+ 
+    <section id="diretoria">
+      <h2>Diretoria</h2>
+      <p>Área de liderança e governança, dedicada ao planejamento estratégico e tomada de decisão.</p>
+    </section>
+  </main>
+ 
+  <footer>
+    &copy; 2025 — Mapa de Escritórios
+  </footer>
+</body>
+</html>
+ 
+ 
